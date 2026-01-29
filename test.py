@@ -1,1 +1,1 @@
-print("gadeer")fre
+print("gadeer")frecdcs
